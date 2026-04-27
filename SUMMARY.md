@@ -17,3 +17,8 @@
 * [Obtener Relaciones](connect+/obtener-relaciones.md)
 * [Mi Información](connect+/mi-informacion.md)
 
+## Agente
+
+* [Inicio rápido](agente/inicio-rapido.md)
+* [Recetas de flujo de trabajo](agente/recetas.md)
+
