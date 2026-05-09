@@ -17,3 +17,10 @@
 * [Obtener Relaciones](connect+/obtener-relaciones.md)
 * [Mi Información](connect+/mi-informacion.md)
 
+## Agent Guides
+
+* [Quick Start](agents/quick-start.md)
+* [Workflow Cookbook](agents/workflows.md)
+* [Concepts](agents/concepts.md)
+* [Entity Reference](agents/entities.md)
+
